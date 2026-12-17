@@ -3,6 +3,25 @@
     <channel>
         <title>voiceflow</title>
         <item>
+            <title>1.4.2</title>
+            <pubDate>Thu, 17 Dec 2026 17:27:23 +0100</pubDate>
+            <link>https://voiceflow.seracreativo.com/</link>
+            <sparkle:fullReleaseNotesLink>https://voiceflow.seracreativo.com/notas-de-version/</sparkle:fullReleaseNotesLink>
+            <sparkle:version>24</sparkle:version>
+            <sparkle:shortVersionString>1.4.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink xml:lang="es">https://voiceflow.seracreativo.com/notas/VoiceFlow-1.4.2.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="en">https://voiceflow.seracreativo.com/notas/en/VoiceFlow-1.4.2.html</sparkle:releaseNotesLink>
+            <enclosure url="https://voiceflow.seracreativo.com/VoiceFlow-1.4.2.zip" length="6983566" type="application/octet-stream" sparkle:edSignature="fMBvusZNX8GSeEEyFx8yP+NM+vVLdljK88zCABhlFx7V6gidC/xC6WGWcEtX93x945vO9jLG7ahPSp39ntKsAA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://voiceflow.seracreativo.com/voiceflow24-23.delta" sparkle:deltaFrom="23" length="1450746" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pDzNQdJYU5qRDyd0vetCeTIbBUtRswuWdGat8UgqozByyLCHx7aqM07wAB83n5JJI5PcOVzeFP/0NxW44fVCDA=="/>
+                <enclosure url="https://voiceflow.seracreativo.com/voiceflow24-22.delta" sparkle:deltaFrom="22" length="2119442" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="w6xW6kTDNHI3rzHbKKtAKcZVlVu6H/rBbha+c54yE2Cbna3hTcJKiYDL9Kttr/nNsPrhFCR3wOPQs9wJZKKlCw=="/>
+                <enclosure url="https://voiceflow.seracreativo.com/voiceflow24-17.delta" sparkle:deltaFrom="17" length="2166614" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9Fufl9CvOwpQvJdiP3yoyLQYJtPdXaj0zoTwV3FdQdT0GT8+TUhM6L05XgqBq6jKdaX9l5+xFPpngl8ESzV+DQ=="/>
+                <enclosure url="https://voiceflow.seracreativo.com/voiceflow24-13.delta" sparkle:deltaFrom="13" length="2177902" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LHEiL87sLzNymM/KZyoGZexRRCKq9IRQkt0P0nQfMOEgFniAi7nBmfJSmyoG0Hl5w1tSCmL85JbsJ43K8RxkAg=="/>
+                <enclosure url="https://voiceflow.seracreativo.com/voiceflow24-10.delta" sparkle:deltaFrom="10" length="2182542" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/Wk0DyHYNqquGbADwwWOVWZWzSdbP7FCir3LSt7k/R/4oAvjPhKFiy95snZ1K0lUeUJfFOck1XUuTOYaJy3QAw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.4.1</title>
             <pubDate>Wed, 28 Oct 2026 19:27:16 +0100</pubDate>
             <link>https://voiceflow.seracreativo.com/</link>
@@ -10,8 +29,6 @@
             <sparkle:version>23</sparkle:version>
             <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink xml:lang="es">https://voiceflow.seracreativo.com/notas/VoiceFlow-1.4.1.html</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="en">https://voiceflow.seracreativo.com/notas/en/VoiceFlow-1.4.1.html</sparkle:releaseNotesLink>
             <enclosure url="https://voiceflow.seracreativo.com/VoiceFlow-1.4.1.zip" length="6968767" type="application/octet-stream" sparkle:edSignature="3AvMSgIrLqn+n35nuJ2gFsHispKe2bEBM52aTrLfAB406wCPD7xuDQIVZRZ58X3Dc1QOGF+ibscEsgq6ZMwOAw=="/>
             <sparkle:deltas>
                 <enclosure url="https://voiceflow.seracreativo.com/voiceflow23-22.delta" sparkle:deltaFrom="22" length="2086582" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="W9oVBGO3LUUsarTnymSVy6lRUJVCcZqrxUA08597W2zi/c3X6SvikFmfbVXZkNmJp82D+EYC+Dmioq3N4NqYDQ=="/>
@@ -20,6 +37,8 @@
                 <enclosure url="https://voiceflow.seracreativo.com/voiceflow23-10.delta" sparkle:deltaFrom="10" length="2152058" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7NTr7NK8xp6pNbQSfxlo7stHrRe5b/GadN6dSHk3KuQSqdI0Zwb0lHq4QhRb+F8XxoRdcReM3hGamizK0Mh/AQ=="/>
                 <enclosure url="https://voiceflow.seracreativo.com/voiceflow23-9.delta" sparkle:deltaFrom="9" length="2156554" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="R3WAtzYVnCouoOKysfgcO44SCEJ4V+XsNyHP+M+G7bsCoIsnQzfD8nMfD8tRzxRhMPdzdwoBF0ccy7/yv1FXCg=="/>
             </sparkle:deltas>
+            <sparkle:releaseNotesLink xml:lang="es">https://voiceflow.seracreativo.com/notas/VoiceFlow-1.4.1.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="en">https://voiceflow.seracreativo.com/notas/en/VoiceFlow-1.4.1.html</sparkle:releaseNotesLink>
         </item>
         <item>
             <title>1.4.0</title>
@@ -39,25 +58,6 @@
             </sparkle:deltas>
             <sparkle:releaseNotesLink xml:lang="es">https://voiceflow.seracreativo.com/notas/VoiceFlow-1.4.0.html</sparkle:releaseNotesLink>
             <sparkle:releaseNotesLink xml:lang="en">https://voiceflow.seracreativo.com/notas/en/VoiceFlow-1.4.0.html</sparkle:releaseNotesLink>
-        </item>
-        <item>
-            <title>1.3.5</title>
-            <pubDate>Wed, 26 Aug 2026 18:55:05 +0200</pubDate>
-            <link>https://voiceflow.seracreativo.com/</link>
-            <sparkle:fullReleaseNotesLink>https://voiceflow.seracreativo.com/notas-de-version/</sparkle:fullReleaseNotesLink>
-            <sparkle:version>17</sparkle:version>
-            <sparkle:shortVersionString>1.3.5</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://voiceflow.seracreativo.com/VoiceFlow-1.3.5.zip" length="6862916" type="application/octet-stream" sparkle:edSignature="Fg2/gzeVSX7FOFJPwtCM8isiFkQK3ZBKiK5XUY2kR42lvLnVty7z9O0TWtQYvg2USYTrMn30oTJiJQOGUU3ZCw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://voiceflow.seracreativo.com/voiceflow17-13.delta" sparkle:deltaFrom="13" length="332818" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="U0iIa2WyuUbPOcQiudyHp3uHmptiYsip+9WRlPMy8eqaG7TSNCgP2+j246AYxdX5S9OZXAyjepIQ1UFJWBO7AA=="/>
-                <enclosure url="https://voiceflow.seracreativo.com/voiceflow17-10.delta" sparkle:deltaFrom="10" length="385438" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IsnV2Ok1w5B2+euEuaz0CWmhPkPAH1ArekyrU8tomj3s/v9LXxL5ouM+xEp1PM+QxQjeBIdTIfUvkXegokywCQ=="/>
-                <enclosure url="https://voiceflow.seracreativo.com/voiceflow17-9.delta" sparkle:deltaFrom="9" length="401734" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hhFtGy6XCBdSBxj6lOimGKl9RyoYtJPhV4EtUu6hl1KVguX8vTtcXdmt7mLOxbyZV/gJLJMhexREdsfnJHeaCA=="/>
-                <enclosure url="https://voiceflow.seracreativo.com/voiceflow17-8.delta" sparkle:deltaFrom="8" length="407122" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="MvK16XMbiq4ekFQ1K55jQo6S86PsnhKAHttKNrv1Jt54FDEcJ9VXQ5dT4HBWd9MnN/P6tng2oYhmZs2ImaZxAw=="/>
-                <enclosure url="https://voiceflow.seracreativo.com/voiceflow17-6.delta" sparkle:deltaFrom="6" length="429662" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="aDRLrr+osEX7CcNiIlnlODsaTsVIDlTzU512/Nnz515e+5PUgsm52ck40pyJmqi/nPZxmMHgAlLRKecz/cYiCg=="/>
-            </sparkle:deltas>
-            <sparkle:releaseNotesLink xml:lang="es">https://voiceflow.seracreativo.com/notas/VoiceFlow-1.3.5.html</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="en">https://voiceflow.seracreativo.com/notas/en/VoiceFlow-1.3.5.html</sparkle:releaseNotesLink>
         </item>
     </channel>
 </rss>

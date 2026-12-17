@@ -52,8 +52,10 @@
   <section class="fila" id="v1.4">
     <div class="texto">
       <h3>Version 1.4</h3>
-      <p class="kicker"><span id="v1.4.1">1.4.1</span> · <span id="v1.4.0">1.4.0</span></p>
+      <p class="kicker"><span id="v1.4.2">1.4.2</span> · <span id="v1.4.1">1.4.1</span> · <span id="v1.4.0">1.4.0</span></p>
       <ul class="checks">
+        <li>VoiceFlow no longer quits the moment you start speaking with the Whisper engine. Its audio reached the system in a format macOS 27.2 rejects by aborting the whole app; it now arrives in one it accepts. A virtual device such as BlackHole is also no longer picked as the microphone.</li>
+        <li>You can pick the microphone in Settings. It still follows the system's by default, but you can now pin the Mac's own even when AirPods or a webcam are connected.</li>
         <li>VoiceFlow no longer quits when the microphone goes away. A USB webcam dropping off for a moment, or the iPhone's mic coming and going through Continuity, left the app broken inside and it would close on its own seconds or minutes later. Now, if there's no microphone when you start dictating, it tells you and stays open.</li>
         <li>Dictated text no longer shows up twice in some apps. When an app was slow to show what it had received, VoiceFlow assumed it hadn't arrived and pasted it again.</li>
         <li>VoiceFlow speaks English. If your Mac is in English, so is the whole app: the screens, the error messages, and the system dialogs asking for the microphone and for speech recognition. Release notes too, which until now always came in Spanish.</li>
@@ -114,7 +116,7 @@
     <a class="boton" href="/VoiceFlow.zip" download>Download for Mac</a>
     <a class="boton2" href="/en/">See what it does</a>
   </div>
-  <p class="requisitos">Version <span id="version">1.4.1</span> · 6.5 MB ·
+  <p class="requisitos">Version <span id="version">1.4.2</span> · 6.5 MB ·
   Intel and Apple&nbsp;Silicon · requires macOS&nbsp;26</p>
 </section>
 <footer>

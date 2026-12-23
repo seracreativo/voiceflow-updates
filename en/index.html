@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
+<meta charset="utf-8">
   <title>Offline dictation for Mac · VoiceFlow</title>
   <meta name="description" content="Dictate into any Mac app with no connection. Hold a key, talk, and the text lands where your cursor is, already cleaned up. Nothing you say leaves your Mac.">
   <link rel="canonical" href="https://voiceflow.seracreativo.com/en/">
@@ -23,13 +23,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" href="/img/icono-64.png">
   <link rel="apple-touch-icon" href="/img/icono.png">
-  <link rel="stylesheet" href="/_estilo.css">
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0d0d10" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f6f6f8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#07080a" media="(prefers-color-scheme: dark)">
+  <link rel="preload" href="/fonts/inter-tight-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/inter-tight-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/home.css">
 </head>
 <body>
-<div class="lineas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-
+<!-- The nav and footer keep this markup: Tools/paginas-sitio.py copies both into the other pages. -->
 <nav>
   <div class="limite">
     <a class="marca" href="/en/"><img src="/img/icono-64.png" alt="">VoiceFlow</a>
@@ -44,513 +45,89 @@
       <a class="boton" href="/VoiceFlow.zip" download>Download</a>
   </div>
 </nav>
-<header class="hero limite">
-  <img class="icono" src="/img/icono-hero.png" width="180" height="180" alt="VoiceFlow icon">
-  <div><span class="pildora">Free to start · 14 days with everything in Pro</span></div>
-  <h1>You talk, it's written.</h1>
-  <p class="entradilla">Hold a key, dictate, and the text lands wherever your cursor is
-  —in Notion, in the terminal, in an email— with the filler words gone and the commas
-  in place. <strong>Nothing you say leaves your Mac.</strong></p>
-  <div class="acciones">
-    <a class="boton" href="/VoiceFlow.zip" download>Download for Mac</a>
-    <a class="boton2" href="#what">See what it does</a>
-  </div>
-  <p class="requisitos">
-    Version <span id="version">1.4.3</span> · 6.5 MB · Intel and Apple&nbsp;Silicon ·
-    requires macOS&nbsp;26
-  </p>
+
+<main>
+<header class="hero">
+<div class="appmark" data-mark="voiceflow"></div>
+<h1>You talk, it's written.</h1>
+<p class="lead">Dictation for Mac: hold a key and the text lands where your cursor is, already clean. Nothing you say leaves your Mac.</p>
+<a class="button" href="/VoiceFlow.zip" download>Download for Mac</a>
+<p class="meta">Free to start · 14 days with everything in Pro<br>Version <span id="version">1.4.3</span> · 6.9 MB · Intel and Apple Silicon · requires macOS 26</p>
 </header>
 
-<div class="limite">
-  <div class="marco hud">
-      <svg class="grafico" id="indicador" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 150" width="660" height="150"
-     role="img" aria-label="The VoiceFlow indicator going through its phases: getting ready, listening with the voice waveform, polishing, translating to Spanish and typing">
-  <style>
-    #indicador .capsula{fill:#16161a}
-    #indicador .barra{fill:#34e07a;transform-box:fill-box;transform-origin:center}
-    #indicador .punto{fill:#34e07a}
-    #indicador .rotulo{fill:#34e07a;font:500 26px 'Inter Tight',system-ui,sans-serif;opacity:0}
-    #indicador .idioma{opacity:0}
-    #indicador .idiomaCaja{fill:#16351f}
-    #indicador .idiomaTxt{fill:#34e07a;font:600 20px 'Inter Tight',system-ui,sans-serif}
-    @media (prefers-color-scheme:dark){#indicador .capsula{fill:#0e0e11}}
-    /* Quien pide no ver movimiento se queda en «Escuchando», que es la fase que
-       explica el producto, en vez de un indicador parpadeando. */
-    @media (prefers-reduced-motion:reduce){
-      #indicador .barra,#indicador .punto,#indicador .rotulo,#indicador .idioma{animation:none!important}
-      #indicador .barra{transform:scaleY(.55)} #indicador .t1{opacity:1}
-    }
-@keyframes o0{0.0%{transform:scaleY(0.297)}2.08%{transform:scaleY(0.374)}4.17%{transform:scaleY(0.321)}6.25%{transform:scaleY(0.227)}8.33%{transform:scaleY(0.251)}10.42%{transform:scaleY(0.352)}12.5%{transform:scaleY(0.188)}14.58%{transform:scaleY(0.188)}16.67%{transform:scaleY(0.188)}18.75%{transform:scaleY(0.188)}20.83%{transform:scaleY(0.188)}22.92%{transform:scaleY(0.188)}25.0%{transform:scaleY(0.188)}27.08%{transform:scaleY(0.188)}29.17%{transform:scaleY(0.188)}31.25%{transform:scaleY(0.188)}33.33%{transform:scaleY(0.188)}35.42%{transform:scaleY(0.188)}37.5%{transform:scaleY(0.188)}39.58%{transform:scaleY(0.188)}41.67%{transform:scaleY(0.188)}43.75%{transform:scaleY(0.188)}45.83%{transform:scaleY(0.188)}47.92%{transform:scaleY(0.188)}50.0%{transform:scaleY(0.188)}52.08%{transform:scaleY(0.242)}54.17%{transform:scaleY(0.234)}56.25%{transform:scaleY(0.332)}58.33%{transform:scaleY(0.371)}60.42%{transform:scaleY(0.285)}62.5%{transform:scaleY(0.219)}64.58%{transform:scaleY(0.285)}66.67%{transform:scaleY(0.371)}68.75%{transform:scaleY(0.332)}70.83%{transform:scaleY(0.234)}72.92%{transform:scaleY(0.242)}75.0%{transform:scaleY(0.343)}77.08%{transform:scaleY(0.366)}79.17%{transform:scaleY(0.273)}81.25%{transform:scaleY(0.22)}83.33%{transform:scaleY(0.297)}85.42%{transform:scaleY(0.374)}87.5%{transform:scaleY(0.321)}89.58%{transform:scaleY(0.227)}91.67%{transform:scaleY(0.251)}93.75%{transform:scaleY(0.352)}95.83%{transform:scaleY(0.36)}97.92%{transform:scaleY(0.261)}100.0%{transform:scaleY(0.223)}}
-#indicador .b0{animation:o0 12.0s linear infinite}
-@keyframes o1{0.0%{transform:scaleY(0.255)}2.08%{transform:scaleY(0.355)}4.17%{transform:scaleY(0.357)}6.25%{transform:scaleY(0.257)}8.33%{transform:scaleY(0.224)}10.42%{transform:scaleY(0.314)}12.5%{transform:scaleY(0.282)}14.58%{transform:scaleY(0.341)}16.67%{transform:scaleY(0.247)}18.75%{transform:scaleY(0.329)}20.83%{transform:scaleY(0.272)}22.92%{transform:scaleY(0.257)}25.0%{transform:scaleY(0.254)}27.08%{transform:scaleY(0.274)}29.17%{transform:scaleY(0.325)}31.25%{transform:scaleY(0.261)}33.33%{transform:scaleY(0.301)}35.42%{transform:scaleY(0.307)}37.5%{transform:scaleY(0.28)}39.58%{transform:scaleY(0.298)}41.67%{transform:scaleY(0.249)}43.75%{transform:scaleY(0.248)}45.83%{transform:scaleY(0.263)}47.92%{transform:scaleY(0.311)}50.0%{transform:scaleY(0.286)}52.08%{transform:scaleY(0.28)}54.17%{transform:scaleY(0.219)}56.25%{transform:scaleY(0.29)}58.33%{transform:scaleY(0.373)}60.42%{transform:scaleY(0.328)}62.5%{transform:scaleY(0.231)}64.58%{transform:scaleY(0.245)}66.67%{transform:scaleY(0.347)}68.75%{transform:scaleY(0.364)}70.83%{transform:scaleY(0.268)}72.92%{transform:scaleY(0.221)}75.0%{transform:scaleY(0.302)}77.08%{transform:scaleY(0.375)}79.17%{transform:scaleY(0.316)}81.25%{transform:scaleY(0.225)}83.33%{transform:scaleY(0.255)}85.42%{transform:scaleY(0.355)}87.5%{transform:scaleY(0.357)}89.58%{transform:scaleY(0.257)}91.67%{transform:scaleY(0.224)}93.75%{transform:scaleY(0.314)}95.83%{transform:scaleY(0.375)}97.92%{transform:scaleY(0.304)}100.0%{transform:scaleY(0.221)}}
-#indicador .b1{animation:o1 12.0s linear infinite}
-@keyframes o2{0.0%{transform:scaleY(0.226)}2.08%{transform:scaleY(0.319)}4.17%{transform:scaleY(0.374)}6.25%{transform:scaleY(0.299)}8.33%{transform:scaleY(0.22)}10.42%{transform:scaleY(0.27)}12.5%{transform:scaleY(0.361)}14.58%{transform:scaleY(0.416)}16.67%{transform:scaleY(0.389)}18.75%{transform:scaleY(0.358)}20.83%{transform:scaleY(0.458)}22.92%{transform:scaleY(0.439)}25.0%{transform:scaleY(0.346)}27.08%{transform:scaleY(0.414)}29.17%{transform:scaleY(0.404)}31.25%{transform:scaleY(0.475)}33.33%{transform:scaleY(0.445)}35.42%{transform:scaleY(0.355)}37.5%{transform:scaleY(0.496)}39.58%{transform:scaleY(0.321)}41.67%{transform:scaleY(0.382)}43.75%{transform:scaleY(0.451)}45.83%{transform:scaleY(0.328)}47.92%{transform:scaleY(0.396)}50.0%{transform:scaleY(0.305)}52.08%{transform:scaleY(0.323)}54.17%{transform:scaleY(0.228)}56.25%{transform:scaleY(0.249)}58.33%{transform:scaleY(0.35)}60.42%{transform:scaleY(0.361)}62.5%{transform:scaleY(0.264)}64.58%{transform:scaleY(0.222)}66.67%{transform:scaleY(0.307)}68.75%{transform:scaleY(0.375)}70.83%{transform:scaleY(0.312)}72.92%{transform:scaleY(0.223)}75.0%{transform:scaleY(0.259)}77.08%{transform:scaleY(0.359)}79.17%{transform:scaleY(0.354)}81.25%{transform:scaleY(0.253)}83.33%{transform:scaleY(0.226)}85.42%{transform:scaleY(0.319)}87.5%{transform:scaleY(0.374)}89.58%{transform:scaleY(0.299)}91.67%{transform:scaleY(0.22)}93.75%{transform:scaleY(0.27)}95.83%{transform:scaleY(0.365)}97.92%{transform:scaleY(0.345)}100.0%{transform:scaleY(0.243)}}
-#indicador .b2{animation:o2 12.0s linear infinite}
-@keyframes o3{0.0%{transform:scaleY(0.219)}2.08%{transform:scaleY(0.275)}4.17%{transform:scaleY(0.368)}6.25%{transform:scaleY(0.341)}8.33%{transform:scaleY(0.24)}10.42%{transform:scaleY(0.235)}12.5%{transform:scaleY(0.555)}14.58%{transform:scaleY(0.585)}16.67%{transform:scaleY(0.526)}18.75%{transform:scaleY(0.618)}20.83%{transform:scaleY(0.447)}22.92%{transform:scaleY(0.563)}25.0%{transform:scaleY(0.533)}27.08%{transform:scaleY(0.528)}29.17%{transform:scaleY(0.491)}31.25%{transform:scaleY(0.607)}33.33%{transform:scaleY(0.639)}35.42%{transform:scaleY(0.496)}37.5%{transform:scaleY(0.554)}39.58%{transform:scaleY(0.37)}41.67%{transform:scaleY(0.565)}43.75%{transform:scaleY(0.549)}45.83%{transform:scaleY(0.654)}47.92%{transform:scaleY(0.602)}50.0%{transform:scaleY(0.438)}52.08%{transform:scaleY(0.359)}54.17%{transform:scaleY(0.259)}56.25%{transform:scaleY(0.223)}58.33%{transform:scaleY(0.312)}60.42%{transform:scaleY(0.375)}62.5%{transform:scaleY(0.307)}64.58%{transform:scaleY(0.222)}66.67%{transform:scaleY(0.264)}68.75%{transform:scaleY(0.361)}70.83%{transform:scaleY(0.35)}72.92%{transform:scaleY(0.249)}75.0%{transform:scaleY(0.228)}77.08%{transform:scaleY(0.323)}79.17%{transform:scaleY(0.374)}81.25%{transform:scaleY(0.294)}83.33%{transform:scaleY(0.219)}85.42%{transform:scaleY(0.275)}87.5%{transform:scaleY(0.368)}89.58%{transform:scaleY(0.341)}91.67%{transform:scaleY(0.24)}93.75%{transform:scaleY(0.235)}95.83%{transform:scaleY(0.335)}97.92%{transform:scaleY(0.37)}100.0%{transform:scaleY(0.282)}}
-#indicador .b3{animation:o3 12.0s linear infinite}
-@keyframes o4{0.0%{transform:scaleY(0.237)}2.08%{transform:scaleY(0.238)}4.17%{transform:scaleY(0.339)}6.25%{transform:scaleY(0.369)}8.33%{transform:scaleY(0.277)}10.42%{transform:scaleY(0.219)}12.5%{transform:scaleY(0.563)}14.58%{transform:scaleY(0.678)}16.67%{transform:scaleY(0.415)}18.75%{transform:scaleY(0.594)}20.83%{transform:scaleY(0.475)}22.92%{transform:scaleY(0.454)}25.0%{transform:scaleY(0.43)}27.08%{transform:scaleY(0.718)}29.17%{transform:scaleY(0.459)}31.25%{transform:scaleY(0.507)}33.33%{transform:scaleY(0.565)}35.42%{transform:scaleY(0.76)}37.5%{transform:scaleY(0.439)}39.58%{transform:scaleY(0.589)}41.67%{transform:scaleY(0.629)}43.75%{transform:scaleY(0.765)}45.83%{transform:scaleY(0.739)}47.92%{transform:scaleY(0.757)}50.0%{transform:scaleY(0.519)}52.08%{transform:scaleY(0.375)}54.17%{transform:scaleY(0.302)}56.25%{transform:scaleY(0.221)}58.33%{transform:scaleY(0.268)}60.42%{transform:scaleY(0.364)}62.5%{transform:scaleY(0.347)}64.58%{transform:scaleY(0.245)}66.67%{transform:scaleY(0.231)}68.75%{transform:scaleY(0.328)}70.83%{transform:scaleY(0.373)}72.92%{transform:scaleY(0.29)}75.0%{transform:scaleY(0.219)}77.08%{transform:scaleY(0.28)}79.17%{transform:scaleY(0.37)}81.25%{transform:scaleY(0.337)}83.33%{transform:scaleY(0.237)}85.42%{transform:scaleY(0.238)}87.5%{transform:scaleY(0.339)}89.58%{transform:scaleY(0.369)}91.67%{transform:scaleY(0.277)}93.75%{transform:scaleY(0.219)}95.83%{transform:scaleY(0.292)}97.92%{transform:scaleY(0.373)}100.0%{transform:scaleY(0.326)}}
-#indicador .b4{animation:o4 12.0s linear infinite}
-@keyframes o5{0.0%{transform:scaleY(0.273)}2.08%{transform:scaleY(0.22)}4.17%{transform:scaleY(0.297)}6.25%{transform:scaleY(0.374)}8.33%{transform:scaleY(0.321)}10.42%{transform:scaleY(0.227)}12.5%{transform:scaleY(0.672)}14.58%{transform:scaleY(0.643)}16.67%{transform:scaleY(0.91)}18.75%{transform:scaleY(0.947)}20.83%{transform:scaleY(0.538)}22.92%{transform:scaleY(0.55)}25.0%{transform:scaleY(0.579)}27.08%{transform:scaleY(0.579)}29.17%{transform:scaleY(0.707)}31.25%{transform:scaleY(0.76)}33.33%{transform:scaleY(0.594)}35.42%{transform:scaleY(0.463)}37.5%{transform:scaleY(0.674)}39.58%{transform:scaleY(0.648)}41.67%{transform:scaleY(0.749)}43.75%{transform:scaleY(0.945)}45.83%{transform:scaleY(0.812)}47.92%{transform:scaleY(0.723)}50.0%{transform:scaleY(0.775)}52.08%{transform:scaleY(0.366)}54.17%{transform:scaleY(0.343)}56.25%{transform:scaleY(0.242)}58.33%{transform:scaleY(0.234)}60.42%{transform:scaleY(0.332)}62.5%{transform:scaleY(0.371)}64.58%{transform:scaleY(0.285)}66.67%{transform:scaleY(0.219)}68.75%{transform:scaleY(0.285)}70.83%{transform:scaleY(0.371)}72.92%{transform:scaleY(0.332)}75.0%{transform:scaleY(0.234)}77.08%{transform:scaleY(0.242)}79.17%{transform:scaleY(0.343)}81.25%{transform:scaleY(0.366)}83.33%{transform:scaleY(0.273)}85.42%{transform:scaleY(0.22)}87.5%{transform:scaleY(0.297)}89.58%{transform:scaleY(0.374)}91.67%{transform:scaleY(0.321)}93.75%{transform:scaleY(0.227)}95.83%{transform:scaleY(0.251)}97.92%{transform:scaleY(0.352)}100.0%{transform:scaleY(0.36)}}
-#indicador .b5{animation:o5 12.0s linear infinite}
-@keyframes o6{0.0%{transform:scaleY(0.316)}2.08%{transform:scaleY(0.225)}4.17%{transform:scaleY(0.255)}6.25%{transform:scaleY(0.355)}8.33%{transform:scaleY(0.357)}10.42%{transform:scaleY(0.257)}12.5%{transform:scaleY(0.928)}14.58%{transform:scaleY(0.549)}16.67%{transform:scaleY(1.064)}18.75%{transform:scaleY(0.991)}20.83%{transform:scaleY(1.049)}22.92%{transform:scaleY(1.002)}25.0%{transform:scaleY(0.755)}27.08%{transform:scaleY(0.759)}29.17%{transform:scaleY(0.579)}31.25%{transform:scaleY(0.902)}33.33%{transform:scaleY(0.554)}35.42%{transform:scaleY(0.557)}37.5%{transform:scaleY(0.643)}39.58%{transform:scaleY(0.615)}41.67%{transform:scaleY(0.723)}43.75%{transform:scaleY(0.548)}45.83%{transform:scaleY(0.516)}47.92%{transform:scaleY(0.608)}50.0%{transform:scaleY(0.577)}52.08%{transform:scaleY(0.337)}54.17%{transform:scaleY(0.37)}56.25%{transform:scaleY(0.28)}58.33%{transform:scaleY(0.219)}60.42%{transform:scaleY(0.29)}62.5%{transform:scaleY(0.373)}64.58%{transform:scaleY(0.328)}66.67%{transform:scaleY(0.231)}68.75%{transform:scaleY(0.245)}70.83%{transform:scaleY(0.347)}72.92%{transform:scaleY(0.364)}75.0%{transform:scaleY(0.268)}77.08%{transform:scaleY(0.221)}79.17%{transform:scaleY(0.302)}81.25%{transform:scaleY(0.375)}83.33%{transform:scaleY(0.316)}85.42%{transform:scaleY(0.225)}87.5%{transform:scaleY(0.255)}89.58%{transform:scaleY(0.355)}91.67%{transform:scaleY(0.357)}93.75%{transform:scaleY(0.257)}95.83%{transform:scaleY(0.224)}97.92%{transform:scaleY(0.314)}100.0%{transform:scaleY(0.375)}}
-#indicador .b6{animation:o6 12.0s linear infinite}
-@keyframes o7{0.0%{transform:scaleY(0.354)}2.08%{transform:scaleY(0.253)}4.17%{transform:scaleY(0.226)}6.25%{transform:scaleY(0.319)}8.33%{transform:scaleY(0.374)}10.42%{transform:scaleY(0.299)}12.5%{transform:scaleY(0.646)}14.58%{transform:scaleY(0.474)}16.67%{transform:scaleY(0.905)}18.75%{transform:scaleY(0.773)}20.83%{transform:scaleY(0.536)}22.92%{transform:scaleY(0.589)}25.0%{transform:scaleY(0.637)}27.08%{transform:scaleY(0.646)}29.17%{transform:scaleY(0.523)}31.25%{transform:scaleY(0.892)}33.33%{transform:scaleY(0.965)}35.42%{transform:scaleY(0.698)}37.5%{transform:scaleY(0.707)}39.58%{transform:scaleY(0.505)}41.67%{transform:scaleY(0.513)}43.75%{transform:scaleY(0.635)}45.83%{transform:scaleY(0.595)}47.92%{transform:scaleY(0.882)}50.0%{transform:scaleY(0.543)}52.08%{transform:scaleY(0.294)}54.17%{transform:scaleY(0.374)}56.25%{transform:scaleY(0.323)}58.33%{transform:scaleY(0.228)}60.42%{transform:scaleY(0.249)}62.5%{transform:scaleY(0.35)}64.58%{transform:scaleY(0.361)}66.67%{transform:scaleY(0.264)}68.75%{transform:scaleY(0.222)}70.83%{transform:scaleY(0.307)}72.92%{transform:scaleY(0.375)}75.0%{transform:scaleY(0.312)}77.08%{transform:scaleY(0.223)}79.17%{transform:scaleY(0.259)}81.25%{transform:scaleY(0.359)}83.33%{transform:scaleY(0.354)}85.42%{transform:scaleY(0.253)}87.5%{transform:scaleY(0.226)}89.58%{transform:scaleY(0.319)}91.67%{transform:scaleY(0.374)}93.75%{transform:scaleY(0.299)}95.83%{transform:scaleY(0.22)}97.92%{transform:scaleY(0.27)}100.0%{transform:scaleY(0.365)}}
-#indicador .b7{animation:o7 12.0s linear infinite}
-@keyframes o8{0.0%{transform:scaleY(0.374)}2.08%{transform:scaleY(0.294)}4.17%{transform:scaleY(0.219)}6.25%{transform:scaleY(0.275)}8.33%{transform:scaleY(0.368)}10.42%{transform:scaleY(0.341)}12.5%{transform:scaleY(0.416)}14.58%{transform:scaleY(0.793)}16.67%{transform:scaleY(0.621)}18.75%{transform:scaleY(0.466)}20.83%{transform:scaleY(0.627)}22.92%{transform:scaleY(0.417)}25.0%{transform:scaleY(0.621)}27.08%{transform:scaleY(0.804)}29.17%{transform:scaleY(0.757)}31.25%{transform:scaleY(0.689)}33.33%{transform:scaleY(0.512)}35.42%{transform:scaleY(0.555)}37.5%{transform:scaleY(0.474)}39.58%{transform:scaleY(0.72)}41.67%{transform:scaleY(0.623)}43.75%{transform:scaleY(0.723)}45.83%{transform:scaleY(0.54)}47.92%{transform:scaleY(0.497)}50.0%{transform:scaleY(0.736)}52.08%{transform:scaleY(0.253)}54.17%{transform:scaleY(0.354)}56.25%{transform:scaleY(0.359)}58.33%{transform:scaleY(0.259)}60.42%{transform:scaleY(0.223)}62.5%{transform:scaleY(0.312)}64.58%{transform:scaleY(0.375)}66.67%{transform:scaleY(0.307)}68.75%{transform:scaleY(0.222)}70.83%{transform:scaleY(0.264)}72.92%{transform:scaleY(0.361)}75.0%{transform:scaleY(0.35)}77.08%{transform:scaleY(0.249)}79.17%{transform:scaleY(0.228)}81.25%{transform:scaleY(0.323)}83.33%{transform:scaleY(0.374)}85.42%{transform:scaleY(0.294)}87.5%{transform:scaleY(0.219)}89.58%{transform:scaleY(0.275)}91.67%{transform:scaleY(0.368)}93.75%{transform:scaleY(0.341)}95.83%{transform:scaleY(0.24)}97.92%{transform:scaleY(0.235)}100.0%{transform:scaleY(0.335)}}
-#indicador .b8{animation:o8 12.0s linear infinite}
-@keyframes o9{0.0%{transform:scaleY(0.37)}2.08%{transform:scaleY(0.337)}4.17%{transform:scaleY(0.237)}6.25%{transform:scaleY(0.238)}8.33%{transform:scaleY(0.339)}10.42%{transform:scaleY(0.369)}12.5%{transform:scaleY(0.652)}14.58%{transform:scaleY(0.611)}16.67%{transform:scaleY(0.597)}18.75%{transform:scaleY(0.601)}20.83%{transform:scaleY(0.577)}22.92%{transform:scaleY(0.421)}25.0%{transform:scaleY(0.509)}27.08%{transform:scaleY(0.46)}29.17%{transform:scaleY(0.36)}31.25%{transform:scaleY(0.36)}33.33%{transform:scaleY(0.437)}35.42%{transform:scaleY(0.431)}37.5%{transform:scaleY(0.563)}39.58%{transform:scaleY(0.643)}41.67%{transform:scaleY(0.488)}43.75%{transform:scaleY(0.637)}45.83%{transform:scaleY(0.653)}47.92%{transform:scaleY(0.643)}50.0%{transform:scaleY(0.463)}52.08%{transform:scaleY(0.225)}54.17%{transform:scaleY(0.316)}56.25%{transform:scaleY(0.375)}58.33%{transform:scaleY(0.302)}60.42%{transform:scaleY(0.221)}62.5%{transform:scaleY(0.268)}64.58%{transform:scaleY(0.364)}66.67%{transform:scaleY(0.347)}68.75%{transform:scaleY(0.245)}70.83%{transform:scaleY(0.231)}72.92%{transform:scaleY(0.328)}75.0%{transform:scaleY(0.373)}77.08%{transform:scaleY(0.29)}79.17%{transform:scaleY(0.219)}81.25%{transform:scaleY(0.28)}83.33%{transform:scaleY(0.37)}85.42%{transform:scaleY(0.337)}87.5%{transform:scaleY(0.237)}89.58%{transform:scaleY(0.238)}91.67%{transform:scaleY(0.339)}93.75%{transform:scaleY(0.369)}95.83%{transform:scaleY(0.277)}97.92%{transform:scaleY(0.219)}100.0%{transform:scaleY(0.292)}}
-#indicador .b9{animation:o9 12.0s linear infinite}
-@keyframes o10{0.0%{transform:scaleY(0.343)}2.08%{transform:scaleY(0.366)}4.17%{transform:scaleY(0.273)}6.25%{transform:scaleY(0.22)}8.33%{transform:scaleY(0.297)}10.42%{transform:scaleY(0.374)}12.5%{transform:scaleY(0.342)}14.58%{transform:scaleY(0.343)}16.67%{transform:scaleY(0.337)}18.75%{transform:scaleY(0.338)}20.83%{transform:scaleY(0.424)}22.92%{transform:scaleY(0.48)}25.0%{transform:scaleY(0.468)}27.08%{transform:scaleY(0.394)}29.17%{transform:scaleY(0.43)}31.25%{transform:scaleY(0.459)}33.33%{transform:scaleY(0.314)}35.42%{transform:scaleY(0.431)}37.5%{transform:scaleY(0.482)}39.58%{transform:scaleY(0.456)}41.67%{transform:scaleY(0.449)}43.75%{transform:scaleY(0.394)}45.83%{transform:scaleY(0.333)}47.92%{transform:scaleY(0.457)}50.0%{transform:scaleY(0.364)}52.08%{transform:scaleY(0.22)}54.17%{transform:scaleY(0.273)}56.25%{transform:scaleY(0.366)}58.33%{transform:scaleY(0.343)}60.42%{transform:scaleY(0.242)}62.5%{transform:scaleY(0.234)}64.58%{transform:scaleY(0.332)}66.67%{transform:scaleY(0.371)}68.75%{transform:scaleY(0.285)}70.83%{transform:scaleY(0.219)}72.92%{transform:scaleY(0.285)}75.0%{transform:scaleY(0.371)}77.08%{transform:scaleY(0.332)}79.17%{transform:scaleY(0.234)}81.25%{transform:scaleY(0.242)}83.33%{transform:scaleY(0.343)}85.42%{transform:scaleY(0.366)}87.5%{transform:scaleY(0.273)}89.58%{transform:scaleY(0.22)}91.67%{transform:scaleY(0.297)}93.75%{transform:scaleY(0.374)}95.83%{transform:scaleY(0.321)}97.92%{transform:scaleY(0.227)}100.0%{transform:scaleY(0.251)}}
-#indicador .b10{animation:o10 12.0s linear infinite}
-@keyframes o11{0.0%{transform:scaleY(0.302)}2.08%{transform:scaleY(0.375)}4.17%{transform:scaleY(0.316)}6.25%{transform:scaleY(0.225)}8.33%{transform:scaleY(0.255)}10.42%{transform:scaleY(0.355)}12.5%{transform:scaleY(0.324)}14.58%{transform:scaleY(0.341)}16.67%{transform:scaleY(0.282)}18.75%{transform:scaleY(0.283)}20.83%{transform:scaleY(0.338)}22.92%{transform:scaleY(0.316)}25.0%{transform:scaleY(0.259)}27.08%{transform:scaleY(0.255)}29.17%{transform:scaleY(0.258)}31.25%{transform:scaleY(0.334)}33.33%{transform:scaleY(0.324)}35.42%{transform:scaleY(0.257)}37.5%{transform:scaleY(0.326)}39.58%{transform:scaleY(0.342)}41.67%{transform:scaleY(0.309)}43.75%{transform:scaleY(0.278)}45.83%{transform:scaleY(0.298)}47.92%{transform:scaleY(0.255)}50.0%{transform:scaleY(0.244)}52.08%{transform:scaleY(0.238)}54.17%{transform:scaleY(0.237)}56.25%{transform:scaleY(0.337)}58.33%{transform:scaleY(0.37)}60.42%{transform:scaleY(0.28)}62.5%{transform:scaleY(0.219)}64.58%{transform:scaleY(0.29)}66.67%{transform:scaleY(0.373)}68.75%{transform:scaleY(0.328)}70.83%{transform:scaleY(0.231)}72.92%{transform:scaleY(0.245)}75.0%{transform:scaleY(0.347)}77.08%{transform:scaleY(0.364)}79.17%{transform:scaleY(0.268)}81.25%{transform:scaleY(0.221)}83.33%{transform:scaleY(0.302)}85.42%{transform:scaleY(0.375)}87.5%{transform:scaleY(0.316)}89.58%{transform:scaleY(0.225)}91.67%{transform:scaleY(0.255)}93.75%{transform:scaleY(0.355)}95.83%{transform:scaleY(0.357)}97.92%{transform:scaleY(0.257)}100.0%{transform:scaleY(0.224)}}
-#indicador .b11{animation:o11 12.0s linear infinite}
-@keyframes o12{0.0%{transform:scaleY(0.259)}2.08%{transform:scaleY(0.359)}4.17%{transform:scaleY(0.354)}6.25%{transform:scaleY(0.253)}8.33%{transform:scaleY(0.226)}10.42%{transform:scaleY(0.319)}12.5%{transform:scaleY(0.188)}14.58%{transform:scaleY(0.188)}16.67%{transform:scaleY(0.188)}18.75%{transform:scaleY(0.188)}20.83%{transform:scaleY(0.188)}22.92%{transform:scaleY(0.188)}25.0%{transform:scaleY(0.188)}27.08%{transform:scaleY(0.188)}29.17%{transform:scaleY(0.188)}31.25%{transform:scaleY(0.188)}33.33%{transform:scaleY(0.188)}35.42%{transform:scaleY(0.188)}37.5%{transform:scaleY(0.188)}39.58%{transform:scaleY(0.188)}41.67%{transform:scaleY(0.188)}43.75%{transform:scaleY(0.188)}45.83%{transform:scaleY(0.188)}47.92%{transform:scaleY(0.188)}50.0%{transform:scaleY(0.188)}52.08%{transform:scaleY(0.275)}54.17%{transform:scaleY(0.219)}56.25%{transform:scaleY(0.294)}58.33%{transform:scaleY(0.374)}60.42%{transform:scaleY(0.323)}62.5%{transform:scaleY(0.228)}64.58%{transform:scaleY(0.249)}66.67%{transform:scaleY(0.35)}68.75%{transform:scaleY(0.361)}70.83%{transform:scaleY(0.264)}72.92%{transform:scaleY(0.222)}75.0%{transform:scaleY(0.307)}77.08%{transform:scaleY(0.375)}79.17%{transform:scaleY(0.312)}81.25%{transform:scaleY(0.223)}83.33%{transform:scaleY(0.259)}85.42%{transform:scaleY(0.359)}87.5%{transform:scaleY(0.354)}89.58%{transform:scaleY(0.253)}91.67%{transform:scaleY(0.226)}93.75%{transform:scaleY(0.319)}95.83%{transform:scaleY(0.374)}97.92%{transform:scaleY(0.299)}100.0%{transform:scaleY(0.22)}}
-#indicador .b12{animation:o12 12.0s linear infinite}
-@keyframes r0{0%,0.0%{opacity:0}1.1%,10.57%{opacity:1}11.67%,100%{opacity:0}}
-#indicador .t0{animation:r0 12.0s linear infinite}
-@keyframes r1{0%,11.67%{opacity:0}12.77%,50.57%{opacity:1}51.67%,100%{opacity:0}}
-#indicador .t1{animation:r1 12.0s linear infinite}
-@keyframes r2{0%,51.67%{opacity:0}52.77%,65.57000000000001%{opacity:1}66.67%,100%{opacity:0}}
-#indicador .t2{animation:r2 12.0s linear infinite}
-@keyframes r3{0%,66.67%{opacity:0}67.77%,82.23%{opacity:1}83.33%,100%{opacity:0}}
-#indicador .t3{animation:r3 12.0s linear infinite}
-@keyframes r4{0%,83.33%{opacity:0}84.42999999999999%,98.9%{opacity:1}100.0%,100%{opacity:0}}
-#indicador .t4{animation:r4 12.0s linear infinite}
-@keyframes idi{0%,65.67%{opacity:0}68.67%,100%{opacity:1}}
-#indicador .idioma{animation:idi 12.0s linear infinite}
-@keyframes lat{0.0%{opacity:1}1.67%{opacity:1}3.33%{opacity:1}5.0%{opacity:1}6.67%{opacity:1}8.33%{opacity:1}10.0%{opacity:1}11.67%{opacity:0.77}13.33%{opacity:0.94}15.0%{opacity:1.0}16.67%{opacity:0.94}18.33%{opacity:0.77}20.0%{opacity:0.59}21.67%{opacity:0.47}23.33%{opacity:0.47}25.0%{opacity:0.59}26.67%{opacity:0.77}28.33%{opacity:0.94}30.0%{opacity:1.0}31.67%{opacity:0.94}33.33%{opacity:0.77}35.0%{opacity:0.59}36.67%{opacity:0.47}38.33%{opacity:0.47}40.0%{opacity:0.59}41.67%{opacity:0.77}43.33%{opacity:0.94}45.0%{opacity:1.0}46.67%{opacity:0.94}48.33%{opacity:0.77}50.0%{opacity:0.59}51.67%{opacity:1}53.33%{opacity:1}55.0%{opacity:1}56.67%{opacity:1}58.33%{opacity:1}60.0%{opacity:1}61.67%{opacity:1}63.33%{opacity:1}65.0%{opacity:1}66.67%{opacity:1}68.33%{opacity:1}70.0%{opacity:1}71.67%{opacity:1}73.33%{opacity:1}75.0%{opacity:1}76.67%{opacity:1}78.33%{opacity:1}80.0%{opacity:1}81.67%{opacity:1}83.33%{opacity:1}85.0%{opacity:1}86.67%{opacity:1}88.33%{opacity:1}90.0%{opacity:1}91.67%{opacity:1}93.33%{opacity:1}95.0%{opacity:1}96.67%{opacity:1}98.33%{opacity:1}100.0%{opacity:1}}
-#indicador .punto{animation:lat 12.0s linear infinite}
-  </style>
-
-  <rect x="10" y="25" width="640" height="100" rx="50.0" class="capsula"/>
-  <circle class="punto" cx="62" cy="75.0" r="7"/>
-  <rect class="barra b0" x="96" y="43.0" width="7" height="64" rx="3.5"/>
-  <rect class="barra b1" x="110" y="43.0" width="7" height="64" rx="3.5"/>
-  <rect class="barra b2" x="124" y="43.0" width="7" height="64" rx="3.5"/>
-  <rect class="barra b3" x="138" y="43.0" width="7" height="64" rx="3.5"/>
-  <rect class="barra b4" x="152" y="43.0" width="7" height="64" rx="3.5"/>
-  <rect class="barra b5" x="166" y="43.0" width="7" height="64" rx="3.5"/>
-  <rect class="barra b6" x="180" y="43.0" width="7" height="64" rx="3.5"/>
-  <rect class="barra b7" x="194" y="43.0" width="7" height="64" rx="3.5"/>
-  <rect class="barra b8" x="208" y="43.0" width="7" height="64" rx="3.5"/>
-  <rect class="barra b9" x="222" y="43.0" width="7" height="64" rx="3.5"/>
-  <rect class="barra b10" x="236" y="43.0" width="7" height="64" rx="3.5"/>
-  <rect class="barra b11" x="250" y="43.0" width="7" height="64" rx="3.5"/>
-  <rect class="barra b12" x="264" y="43.0" width="7" height="64" rx="3.5"/>
-  <text class="rotulo t0" x="304" y="84.0">Getting ready</text>
-  <text class="rotulo t1" x="304" y="84.0">Listening</text>
-  <text class="rotulo t2" x="304" y="84.0">Polishing</text>
-  <text class="rotulo t3" x="304" y="84.0">Translating</text>
-  <text class="rotulo t4" x="304" y="84.0">Typing</text>
-  <g class="idioma">
-    <rect class="idiomaCaja" x="544" y="56.0" width="76" height="38" rx="19"/>
-    <text class="idiomaTxt" x="562" y="82.0">→ ES</text>
-  </g>
-</svg>
-  </div>
+<div class="stage reveal" aria-hidden="true">
+<div class="menubar"><span>Mail</span><span>9:41</span></div>
+<div class="island" id="island">
+<div class="head"><span class="wave"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i></span><span class="state" id="state"></span></div>
+<div class="card"><p id="heard"></p></div>
+</div>
+<div class="doc"><div class="bar"><i></i><i></i><i></i><span id="doctitle"></span></div>
+<p><span id="typed"></span><span class="caret"></span></p></div>
+<div class="keys"><kbd id="key">⌥</kbd><span>Hold and talk</span></div>
 </div>
 
-<section class="limite bloque" id="what">
-  <p class="kicker">What it does</p>
-  <h2>Dictating fast isn't the point<br>if you have to go back over it.</h2>
-  <p class="apagado">Every dictation app writes down what it hears. The work starts
-  after that: taking out the «uh», putting in the commas, and dropping the half-sentence
-  you corrected mid-thought. VoiceFlow does that before the text reaches the screen,
-  and it does it on your Mac.</p>
-</section>
-<div class="limite">
-  <section class="fila">
-    <div class="texto">
-      <p class="kicker">01 · The gesture</p>
-      <h3>One key. No windows, no buttons.</h3>
-      <p class="apagado">Hold it down, talk, let go. The text appears where your cursor was, in whatever app you happen to be in — no plugins and no integrations.</p>
-      <ul class="checks">
-        <li><strong>Works in any app</strong>, including the terminal</li>
-        <li><strong>Nothing to click</strong>: no windows and no popups</li>
-        <li><strong>Offline</strong>, and just as fast</li>
-      </ul>
-    </div>
-    <div class="media"><div class="marco">
-      <svg class="grafico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400"
-     width="720" height="400" role="img" aria-label="In any app: you hold the option key, the «Listening» indicator appears, and the text lands where your cursor was">
-  <rect x="1" y="1" width="718" height="398" rx="14" class="lienzo"/>
-  <path d="M1 15a14 14 0 0 1 14-14h690a14 14 0 0 1 14 14v26H1z" class="barra"/>
-  <circle cx="26" cy="21" r="6" class="p1"/>
-  <circle cx="46" cy="21" r="6" class="p2"/>
-  <circle cx="66" cy="21" r="6" class="p3"/>
-  <line x1="1" y1="41" x2="719" y2="41" class="borde"/>
-  <rect x="1" y="1" width="718" height="398" rx="14" class="borde"/>
+<section class="showcase reveal"><h2>What it looks like inside</h2>
+<div data-shots='{"path": "/img/app/en/", "list": [["dictation", "Dictar", "Dictate"], ["history", "Historial", "History"], ["display", "En el notch", "In the notch"]]}'></div></section>
 
-  <text x="40" y="82" class="rotulo">IN ANY APP</text>
+<section class="reveal" id="what"><h2>One key. No windows, no buttons.</h2>
+<ol class="flow"><li style="--i:0"><svg viewBox="0 0 24 24"><path d="M4 7h16v10H4zM8 14h8M8 10.5h.01M12 10.5h.01M16 10.5h.01"/></svg><span>You hold the key</span></li><li style="--i:1"><svg viewBox="0 0 24 24"><path d="M12 4a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V7a3 3 0 0 0-3-3zM6 11a6 6 0 0 0 12 0M12 17v3"/></svg><span>You talk</span></li><li style="--i:2"><svg viewBox="0 0 24 24"><path d="M5 7h14M5 12h9M5 17h6M15 16l2 2 4-4"/></svg><span>It's cleaned</span></li><li style="--i:3"><svg viewBox="0 0 24 24"><path d="M12 5v14M9 5h6M9 19h6"/></svg><span>It's typed</span></li></ol>
+<p class="meta">Let go when you are done. Works in any app, including the terminal.</p></section>
 
-  <rect x="32" y="100" width="656" height="120" rx="11" class="panel"/>
-  <text x="54" y="140" class="fuerte">See you tomorrow at three at the office.</text>
-  <line x1="409" y1="124" x2="409" y2="148" class="cursor"/>
-  <text x="54" y="186" class="suave">The text lands where your cursor was.</text>
+<section class="reveal"><h2>Dictating fast isn't the point if you have to go back over it.</h2>
+<div class="grid">
+<article><div class="art levels" aria-hidden="true"><span style="--i:0">Verbatim</span><span style="--i:1">Clean</span><span style="--i:2">Polished</span></div><h3>A level per app</h3><p>Verbatim in the terminal, polished in email. VoiceFlow remembers which one you use where.</p></article>
+<article><div class="art fix" aria-hidden="true"><p><s>forty euros,</s> <s>sorry,</s> <span>fifty euros</span></p></div><h3>Correct yourself out loud</h3><p>Mark the correction and only the good version gets typed.</p></article>
+<article id="translator"><div class="art translate" aria-hidden="true"><p class="from">Nos vemos mañana a las tres.</p><p class="to">See you tomorrow at three.</p></div><h3>Select and translate</h3><p>Press the shortcut, then copy it or replace the original in place.</p></article>
+<article><div class="art terms" aria-hidden="true"><p style="--i:0"><span>swift you eye</span><b>SwiftUI</b></p><p style="--i:1"><span>kay va</span><b>Keyva</b></p><p style="--i:2"><span>app delegate dot swift</span><b>AppDelegate.swift</b></p></div><h3>Your words, spelled right</h3><p>Names, acronyms and jargon, exactly as you spelled them.</p></article>
+</div></section>
 
-  <line x1="300" y1="282" x2="300" y2="290" class="onda"/>
-  <line x1="307" y1="277" x2="307" y2="295" class="onda"/>
-  <line x1="314" y1="272" x2="314" y2="300" class="onda"/>
-  <line x1="321" y1="268" x2="321" y2="304" class="onda"/>
-  <line x1="328" y1="273" x2="328" y2="299" class="onda"/>
-  <line x1="335" y1="266" x2="335" y2="306" class="onda"/>
-  <line x1="342" y1="276" x2="342" y2="296" class="onda"/>
-  <line x1="349" y1="271" x2="349" y2="301" class="onda"/>
-  <line x1="356" y1="280" x2="356" y2="292" class="onda"/>
-  <line x1="363" y1="275" x2="363" y2="297" class="onda"/>
-  <line x1="370" y1="282" x2="370" y2="290" class="onda"/>
+<section class="reveal"><h2>Getting started</h2>
+<ol class="steps">
+<li><span>Download VoiceFlow and open it. It is signed with a Developer ID and notarised by Apple.</span></li>
+<li><span>Allow the <strong>microphone</strong>, so it can hear you.</span></li>
+<li><span>Allow <strong>Accessibility</strong>: it is the only way macOS lets an app type inside another one.</span></li>
+<li><span>Put your cursor where you want the text, hold the key and talk.</span></li>
+</ol></section>
 
-  <rect x="232" y="258" width="256" height="56" rx="28" class="capsula"/>
-  <circle cx="256" cy="286" r="4" fill="#34e07a"/>
-  <line x1="272" y1="282" x2="272" y2="290" class="onda"/>
-  <line x1="279" y1="277" x2="279" y2="295" class="onda"/>
-  <line x1="286" y1="272" x2="286" y2="300" class="onda"/>
-  <line x1="293" y1="268" x2="293" y2="304" class="onda"/>
-  <line x1="300" y1="273" x2="300" y2="299" class="onda"/>
-  <line x1="307" y1="266" x2="307" y2="306" class="onda"/>
-  <line x1="314" y1="276" x2="314" y2="296" class="onda"/>
-  <line x1="321" y1="271" x2="321" y2="301" class="onda"/>
-  <line x1="328" y1="280" x2="328" y2="292" class="onda"/>
-  <line x1="335" y1="275" x2="335" y2="297" class="onda"/>
-  <line x1="342" y1="282" x2="342" y2="290" class="onda"/>
-
-  <text x="366" y="292" class="capstxt">Listening</text>
-
-  <text x="40" y="362" class="rotulo">WHILE YOU HOLD</text>
-  <rect x="232" y="336" width="76" height="42" rx="9" class="chip"/>
-  <text x="256" y="363" class="chiptxt">⌥ opt</text>
-  <text x="324" y="363" class="suave">and talk</text>
-</svg>
-    </div></div>
-  </section>
-  <section class="fila derecha">
-    <div class="texto">
-      <p class="kicker">02 · Polish</p>
-      <h3>Three levels, and a different one per app.</h3>
-      <p class="apagado">In the terminal you want exactly what you said. In an email you want it to read well. VoiceFlow remembers which level you use in each app and applies it on its own.</p>
-      <ul class="checks">
-        <li><strong>Verbatim</strong> — as spoken, untouched</li>
-        <li><strong>Clean</strong> — filler words out, punctuation in</li>
-        <li><strong>Polished</strong> — reordered so it reads in one go</li>
-      </ul>
-    </div>
-    <div class="media"><div class="marco">
-      <svg class="grafico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 452"
-     width="720" height="452" role="img" aria-label="The three polish levels applied to the same sentence: Verbatim leaves it as spoken, Clean punctuates it and Polished rewrites it">
-  <rect x="1" y="1" width="718" height="450" rx="14" class="lienzo"/>
-  <path d="M1 15a14 14 0 0 1 14-14h690a14 14 0 0 1 14 14v26H1z" class="barra"/>
-  <circle cx="26" cy="21" r="6" class="p1"/>
-  <circle cx="46" cy="21" r="6" class="p2"/>
-  <circle cx="66" cy="21" r="6" class="p3"/>
-  <line x1="1" y1="41" x2="719" y2="41" class="borde"/>
-  <rect x="1" y="1" width="718" height="450" rx="14" class="borde"/>
-
-  <text x="40" y="82" class="rotulo">WHAT YOU SAID</text>
-  <text x="40" y="112" class="suave"><tspan class="tacha">so</tspan> let's move tomorrow's meeting Marta can't make it better Thursday</text>
-  <path d="M360 130v26m0 0-8-8m8 8 8-8" class="flecha"/>
-  <rect x="32" y="174" width="656" height="76" rx="11" class="panel"/>
-  <text x="54" y="204" class="rotulo">VERBATIM · TERMINAL AND CODE</text>
-  <text x="54" y="234" class="suave">let's move tomorrow's meeting Marta can't make it better Thursday</text>
-  <rect x="32" y="262" width="656" height="76" rx="11" class="panel"/>
-  <text x="54" y="292" class="rotulo">CLEAN · NOTES AND MESSAGES</text>
-  <text x="54" y="322" class="suave">Let's move tomorrow's meeting, Marta can't make it, better Thursday.</text>
-  <rect x="32" y="350" width="656" height="76" rx="11" class="panel"/>
-  <text x="54" y="380" class="rotulo">POLISHED · EMAIL</text>
-  <text x="54" y="410" class="fuerte">Moving tomorrow's meeting to Thursday: Marta can't make it.</text>
-</svg>
-    </div></div>
-  </section>
-  <section class="fila">
-    <div class="texto">
-      <p class="kicker">03 · Corrections</p>
-      <h3>You correct yourself out loud, it keeps the good one.</h3>
-      <p class="apagado">Talking isn't writing. You stumble, you say a time and change it halfway through. When you mark the correction, VoiceFlow keeps the good version and drops the other — before anything is typed, not after.</p>
-      <ul class="checks">
-        <li>«forty euros, <strong>sorry</strong>, fifty» — fifty gets typed</li>
-        <li>«Monday, <strong>no, make it</strong> Tuesday» — Tuesday gets typed</li>
-        <li>Two corrections in one dictation, each in its place</li>
-      </ul>
-    </div>
-    <div class="media"><div class="marco">
-      <svg class="grafico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400"
-     width="720" height="400" role="img" aria-label="From what you say to what gets typed: «uh… see you tomorrow at two, no, make it three» becomes «See you tomorrow at three.»">
-  <rect x="1" y="1" width="718" height="398" rx="14" class="lienzo"/>
-  <path d="M1 15a14 14 0 0 1 14-14h690a14 14 0 0 1 14 14v26H1z" class="barra"/>
-  <circle cx="26" cy="21" r="6" class="p1"/>
-  <circle cx="46" cy="21" r="6" class="p2"/>
-  <circle cx="66" cy="21" r="6" class="p3"/>
-  <line x1="1" y1="41" x2="719" y2="41" class="borde"/>
-  <rect x="1" y="1" width="718" height="398" rx="14" class="borde"/>
-
-  <text x="40" y="90" class="rotulo">WHAT YOU SAY</text>
-  <rect x="32" y="104" width="656" height="86" rx="11" class="panel"/>
-  <text x="52" y="140" class="suave"><tspan class="tacha">uh…</tspan> see you tomorrow at <tspan class="tacha">two,</tspan></text>
-  <text x="52" y="168" class="suave"><tspan class="tacha">no, make it</tspan> three</text>
-
-  <path d="M360 208v34m0 0-9-9m9 9 9-9" class="flecha"/>
-
-  <text x="40" y="288" class="rotulo">WHAT GETS TYPED</text>
-  <rect x="32" y="302" width="656" height="62" rx="11" class="panel"/>
-  <text x="52" y="341" class="fuerte">See you tomorrow at three.</text>
-</svg>
-    </div></div>
-  </section>
-  <section class="fila derecha" id="translator">
-    <div class="texto">
-      <p class="kicker">04 · Translator</p>
-      <h3>Select, press, and it's translated.</h3>
-      <p class="apagado">Select text in any app, press the shortcut, and a small panel shows the translation. Copy it, or replace the original in place.</p>
-      <p class="apagado">It runs on your Mac too: the language pack downloads once and never again.</p>
-    </div>
-    <div class="media"><div class="marco">
-      <svg class="grafico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400"
-     width="720" height="400" role="img" aria-label="You select some Spanish text, press the shortcut, and a small panel shows the English translation, with copy and replace actions">
-  <rect x="1" y="1" width="718" height="398" rx="14" class="lienzo"/>
-  <path d="M1 15a14 14 0 0 1 14-14h690a14 14 0 0 1 14 14v26H1z" class="barra"/>
-  <circle cx="26" cy="21" r="6" class="p1"/>
-  <circle cx="46" cy="21" r="6" class="p2"/>
-  <circle cx="66" cy="21" r="6" class="p3"/>
-  <line x1="1" y1="41" x2="719" y2="41" class="borde"/>
-  <rect x="1" y="1" width="718" height="398" rx="14" class="borde"/>
-
-  <text x="40" y="82" class="rotulo">SELECT IT AND PRESS THE SHORTCUT</text>
-  <rect x="52" y="98" width="404" height="28" rx="4" class="sel"/>
-  <text x="54" y="120" class="fuerte">See you tomorrow at three.</text>
-
-  <rect x="112" y="164" width="496" height="180" rx="16" class="capsula"/>
-  <text x="140" y="202" class="capstxt">Spanish → English</text>
-  <path d="M262 190h16m0 0-5-5m5 5-5 5M278 198h-16m0 0 5-5m-5 5 5 5" class="flecha"/>
-  <text x="578" y="203" class="capsdebil">✕</text>
-  <text x="140" y="252" class="capsfuerte">See you tomorrow at three.</text>
-  <rect x="332" y="282" width="118" height="40" rx="20" class="btn2"/>
-  <text x="352" y="308" class="btn2txt">Copy <tspan class="btn2tecla">⌘C</tspan></text>
-  <rect x="462" y="282" width="122" height="40" rx="20" class="btn1"/>
-  <text x="482" y="308" class="btn1txt">Replace <tspan class="btn1tecla">⏎</tspan></text>
-
-  <text x="40" y="382" class="rotulo">IT REPLACES THE TEXT IN PLACE</text>
-</svg>
-    </div></div>
-  </section>
-  <section class="fila">
-    <div class="texto">
-      <p class="kicker">05 · Your words</p>
-      <h3>Odd names, spelled right.</h3>
-      <p class="apagado">Proper nouns, acronyms, jargon, your client's surname. You tell it once and they always come out exactly as you spelled them, however the speech engine hears them.</p>
-      <ul class="checks">
-        <li><strong>Handed to the speech engine</strong> before transcribing, not after</li>
-        <li><strong>Unlimited terms</strong> in Pro</li>
-        <li><strong>Synced</strong> across your devices</li>
-      </ul>
-    </div>
-    <div class="media"><div class="marco">
-      <svg class="grafico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390"
-     width="720" height="390" role="img" aria-label="Three terms the speech engine mishears and VoiceFlow spells correctly: SwiftUI, Keyva and AppDelegate.swift">
-  <rect x="1" y="1" width="718" height="388" rx="14" class="lienzo"/>
-  <path d="M1 15a14 14 0 0 1 14-14h690a14 14 0 0 1 14 14v26H1z" class="barra"/>
-  <circle cx="26" cy="21" r="6" class="p1"/>
-  <circle cx="46" cy="21" r="6" class="p2"/>
-  <circle cx="66" cy="21" r="6" class="p3"/>
-  <line x1="1" y1="41" x2="719" y2="41" class="borde"/>
-  <rect x="1" y="1" width="718" height="388" rx="14" class="borde"/>
-
-  <text x="40" y="82" class="rotulo">WHAT THE SPEECH ENGINE HEARS</text>
-  <text x="348" y="82" class="rotulo">WHAT GETS TYPED</text>
-  <rect x="32" y="100" width="656" height="58" rx="11" class="panel"/>
-  <text x="54" y="136" class="suave">swift you eye</text>
-  <path d="M300 124h22m0 0-7-7m7 7-7 7" class="flecha"/>
-  <text x="348" y="136" class="fuerte">SwiftUI</text>
-  <rect x="32" y="170" width="656" height="58" rx="11" class="panel"/>
-  <text x="54" y="206" class="suave">kay va</text>
-  <path d="M300 194h22m0 0-7-7m7 7-7 7" class="flecha"/>
-  <text x="348" y="206" class="fuerte">Keyva</text>
-  <rect x="32" y="240" width="656" height="58" rx="11" class="panel"/>
-  <text x="54" y="276" class="suave">app delegate dot swift</text>
-  <path d="M300 264h22m0 0-7-7m7 7-7 7" class="flecha"/>
-  <text x="348" y="276" class="fuerte">AppDelegate.swift</text>
-  <text x="40" y="352" class="verde">✓ Handed to the speech engine before transcribing, not after</text>
-</svg>
-    </div></div>
-  </section>
-  <section class="fila derecha" id="engine">
-    <div class="texto">
-      <p class="kicker">06 · The engine</p>
-      <h3>And if you want more accuracy, it downloads.</h3>
-      <p class="apagado">By default VoiceFlow uses the speech engine macOS&nbsp;26 already ships with. That's why the download is 6.5&nbsp;MB and it dictates from the first minute: nothing to fetch.</p>
-      <p class="apagado">Whisper is there too, switched off, for anyone who wants it. It raises accuracy and it raises the weight — and it also runs on your Mac.</p>
-    </div>
-    <div class="media"><div class="marco">
-      <svg class="grafico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420"
-     role="img" aria-label="By default it uses the macOS engine, which downloads nothing. Whisper is available as an alternative and also runs on the Mac: Small 181 MB, Turbo 547 MB and Large 1 GB, trading weight for accuracy">
-  <rect x="1" y="1" width="718" height="418" rx="14" class="lienzo"/>
-  <path d="M1 15a14 14 0 0 1 14-14h690a14 14 0 0 1 14 14v26H1z" class="barra"/>
-  <circle cx="26" cy="21" r="6" class="p1"/><circle cx="46" cy="21" r="6" class="p2"/><circle cx="66" cy="21" r="6" class="p3"/>
-  <line x1="1" y1="41" x2="719" y2="41" class="borde"/>
-  <rect x="1" y="1" width="718" height="418" rx="14" class="borde"/>
-
-  <text x="40" y="76" class="rotulo">DEFAULT · NOTHING TO DOWNLOAD</text>
-  <text x="666" y="76" class="rotulo" text-anchor="end">ACCURACY</text>
-  <rect x="32" y="90" width="656" height="62" rx="11" class="panelsel"/>
-  <rect x="32" y="90" width="656" height="62" rx="11" class="selborde"/>
-  <text x="54" y="117" class="fuerte">macOS engine</text>
-  <text x="54" y="138" class="dato">Already in the system. Starts instantly.</text>
-  <text x="470" y="117" class="dato" text-anchor="end">0 MB</text>
-  <rect x="490" y="110" width="176" height="7" rx="3.5" class="barrafondo"/>
-  <rect x="490" y="110" width="109" height="7" rx="3.5" class="barrallena"/>
-  <text x="666" y="138" class="azul" text-anchor="end">IN USE</text>
-  <text x="40" y="196" class="rotulo">OPTIONAL · WHISPER, ALSO ON YOUR MAC</text>
-  <rect x="32" y="210" width="656" height="62" rx="11" class="panel"/>
-  <text x="54" y="237" class="fuerte">Small</text>
-  <text x="54" y="258" class="dato">Balanced, and enough for everyday dictation.</text>
-  <text x="470" y="237" class="dato" text-anchor="end">181 MB</text>
-  <rect x="490" y="230" width="176" height="7" rx="3.5" class="barrafondo"/>
-  <rect x="490" y="230" width="123" height="7" rx="3.5" class="barrallena"/>
-  <rect x="32" y="282" width="656" height="62" rx="11" class="panel"/>
-  <text x="54" y="309" class="fuerte">Turbo</text>
-  <text x="54" y="330" class="dato">Nearly as accurate as Large, and far faster.</text>
-  <text x="470" y="309" class="dato" text-anchor="end">547 MB</text>
-  <rect x="490" y="302" width="176" height="7" rx="3.5" class="barrafondo"/>
-  <rect x="490" y="302" width="162" height="7" rx="3.5" class="barrallena"/>
-  <rect x="32" y="354" width="656" height="62" rx="11" class="panel"/>
-  <text x="54" y="381" class="fuerte">Large</text>
-  <text x="54" y="402" class="dato">The most accurate, and the slowest and heaviest.</text>
-  <text x="470" y="381" class="dato" text-anchor="end">1 GB</text>
-  <rect x="490" y="374" width="176" height="7" rx="3.5" class="barrafondo"/>
-  <rect x="490" y="374" width="176" height="7" rx="3.5" class="barrallena"/>
-</svg>
-    </div></div>
-  </section>
+<section class="reveal pricing" id="pricing"><h2>Free, and it doesn't expire.</h2>
+<p class="sub">The free plan isn't a crippled version or a trial that breaks: it's one of the three polish levels, complete, for good.</p>
+<div class="plans">
+<div class="plan"><h3>Free</h3><p class="price"><strong>€0</strong> <span>forever</span></p>
+<ul><li>Full dictation, no word limit</li><li>Rule-based cleanup (Verbatim level)</li><li>Translator</li><li>25 custom terms</li><li>7 days of history</li></ul></div>
+<div class="plan"><h3>VoiceFlow Pro</h3><p class="price"><strong>€59</strong> <span>once, no subscription</span></p>
+<ul><li>Everything in Free</li><li><strong>Clean and Polished</strong> levels</li><li>A level per app, remembered</li><li>Unlimited custom terms</li><li>Full history</li><li>One year of updates, and they keep working after that</li></ul><a class="button" href="/en/buy/">Buy Pro</a></div>
 </div>
+<p class="meta">When you install it you get <strong>14 days with everything in Pro</strong>, no account and no card. When they end nothing breaks and nothing is deleted: the extras go and you keep dictating. Refunds: 30 days, no questions, minus the payment processor's fee (around €2), which doesn't come back on a refund.</p></section>
 
-<section class="limite bloque" id="privacy">
-  <p class="kicker">Privacy</p>
-  <h2>It's not that we don't sell your data.<br>It's that we don't have it.</h2>
-  <p class="apagado">The transcription is done by the system's own speech engine, and the
-  cleanup by rules and the language model macOS already ships with. There is no server
-  of ours in the middle: neither the audio nor the text is sent anywhere, and VoiceFlow
-  works the same with no connection.</p>
-  <p class="apagado">That isn't a promise on a web page. It's how it's built: <strong>the
-  code that would send anything doesn't exist</strong>. The app has no accounts and no
-  telemetry — we don't know how many people use it, what they dictate, or when. This
-  site counts visits, without cookies and without identifying anyone, which is why it
-  never asked you to accept anything.</p>
-  <p class="apagado"><a href="/en/offline-dictation-mac/">How dictation works on a Mac
-  with no internet</a>, and how it compares to
-  <a href="/en/vs/macos-dictation/">the dictation macOS already has</a>,
-  <a href="/en/vs/wispr-flow/">to Wispr Flow</a> and
-  <a href="/en/vs/superwhisper/">to Superwhisper</a>.</p>
-</section>
+<section class="reveal"><h2>Questions</h2>
+<div class="faq">
+<details id="privacy"><summary>Does anything leave my Mac?</summary><div><p>No. The system's own speech engine does the transcription, and the cleanup is done by rules and the language model macOS already ships with. There is no server of ours, no accounts and no telemetry. This site counts visits, without cookies and without identifying anyone.</p><p><a href="/en/privacy/">Privacy</a></p></div></details>
+<details><summary>Does it work without internet?</summary><div><p>Yes: transcribing, cleaning up, corrections, your vocabulary and typing at the cursor. Rewriting the whole text too, with Apple Intelligence. The translator downloads each language once, and checking for updates needs a connection.</p><p><a href="/en/offline-dictation-mac/">How dictation works on a Mac with no internet</a></p></div></details>
+<details id="engine"><summary>Which speech engine does it use?</summary><div><p>By default the one macOS 26 ships with: nothing to download, and it dictates from the first minute. If you want more accuracy you can turn on Whisper, which also runs on your Mac: Small (181 MB), Turbo (547 MB) or Large (1 GB).</p></div></details>
+<details><summary>How does it compare?</summary><div><p>With <a href="/en/vs/macos-dictation/">the dictation macOS already has</a>, <a href="/en/vs/wispr-flow/">with Wispr Flow</a> and <a href="/en/vs/superwhisper/">with Superwhisper</a>.</p></div></details>
+<details id="licence"><summary>How does the licence work?</summary><div><p>It is tied to your iCloud account, so it works on every device of yours and on nobody else's. It is checked offline, on your Mac, and shows up on your other devices through the iCloud Keychain. After the year of updates it stays yours on the versions it covered.</p><p><a href="/en/licence/">How the licence works</a></p></div></details>
+<details><summary>How do I buy Pro?</summary><div><p>Under Licence, inside the app, a button writes the email with your account code. You get the payment link (€59, VAT included) and, once paid, your licence: paste it and Pro is active.</p><p><a href="/en/buy/">Buy Pro</a> · <a href="/en/terms/">Terms of purchase</a></p></div></details>
+<details><summary>What do I need?</summary><div><p>A Mac with macOS 26, Intel or Apple Silicon. It asks for two permissions, microphone and Accessibility; it doesn't ask for screen recording. It updates itself and every update is signed.</p></div></details>
+</div></section>
 
-<section class="limite bloque" id="pricing">
-  <p class="kicker">Pricing</p>
-  <h2>Free, and it doesn't expire.</h2>
-  <p class="apagado">The free plan isn't a crippled version or a trial that breaks: it's
-  one of the three polish levels, complete, for good.</p>
-  <div class="planes ancho">
-    <div class="plan">
-      <h3>Free</h3>
-      <div class="precio"><strong>€0</strong> <span>forever</span></div>
-      <ul class="checks">
-        <li>Full dictation, no word limit</li>
-        <li>Rule-based cleanup (Verbatim level)</li>
-        <li>Translator</li>
-        <li>25 custom terms</li>
-        <li>7 days of history</li>
-      </ul>
-    </div>
-    <div class="plan destacado">
-      <h3>VoiceFlow Pro</h3>
-      <div class="precio"><strong>€59</strong> <span>once, no subscription</span></div>
-      <ul class="checks">
-        <li>Everything in Free</li>
-        <li><strong>Clean and Polished</strong> levels</li>
-        <li>A level per app, remembered</li>
-        <li>Unlimited custom terms</li>
-        <li>Full history</li>
-        <li>One year of updates, and they keep working after that</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<div class="limite">
-  <section class="fila derecha" id="licence">
-    <div class="texto">
-      <p class="kicker">The licence</p>
-      <h3>Bought once, and it doesn't phone home.</h3>
-      <p class="apagado">The licence is tied to your iCloud account, so it works on every
-      device of yours and on nobody else's. It's checked offline: VoiceFlow never asks
-      anyone for permission to run.</p>
-    </div>
-    <div class="media"><div class="marco">
-      <svg class="grafico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430"
-     role="img" aria-label="You paste the licence once, the signature is verified on your own Mac with no connection and no server, and it shows up on your other devices through the iCloud Keychain">
-  <rect x="1" y="1" width="718" height="428" rx="14" class="lienzo"/>
-  <path d="M1 15a14 14 0 0 1 14-14h690a14 14 0 0 1 14 14v26H1z" class="barra"/>
-  <circle cx="26" cy="21" r="6" class="p1"/>
-  <circle cx="46" cy="21" r="6" class="p2"/>
-  <circle cx="66" cy="21" r="6" class="p3"/>
-  <line x1="1" y1="41" x2="719" y2="41" class="borde"/>
-  <rect x="1" y="1" width="718" height="428" rx="14" class="borde"/>
-
-  <text x="40" y="82" class="rotulo">YOU PASTE IT ONCE</text>
-  <rect x="32" y="98" width="656" height="52" rx="10" class="panel"/>
-  <text x="52" y="130" class="clave">VF1.eyJ2IjoxLCJlIjoiYW5hQGV4YW1wbGUuY29tIiwicCI6InBybyJ9…</text>
-
-  <path d="M360 166v26m0 0-8-8m8 8 8-8" class="verdetrazo"/>
-
-  <rect x="32" y="196" width="656" height="92" rx="12" class="panel"/>
-  <circle cx="72" cy="242" r="15" class="verdetrazo"/>
-  <path d="M65 242l5 5 10-11" class="verdetrazo"/>
-  <text x="102" y="236" class="fuerte">Signature verified on this Mac</text>
-  <text x="102" y="260" class="suave">Offline. No account. Nobody asked.</text>
-
-  <g id="sinservidor" transform="translate(590,236)">
-    <!-- Contorno de nube clásico, dibujado a su tamaño natural y encogido con `scale`.
-         El `translate` de dentro lo centra: sale de medir el `getBBox()` real del path,
-         porque un contorno de nube no es simétrico respecto a sus coordenadas. -->
-    <g transform="scale(0.46) translate(-50,-40)">
-      <path id="nube" class="nube"
-            d="M25 60a20 20 0 0 1 0-40 10 10 0 0 1 20-10 15 15 0 0 1 30 10 15 15 0 0 1 0 40z"/>
-    </g>
-    <line x1="-13" y1="4" x2="13" y2="-14" class="tachaln"/>
-    <text id="rotnube" x="0" y="30" text-anchor="middle" class="suave" style="font-size:13px">no server</text>
-  </g>
-
-  <text x="40" y="322" class="rotulo">AND IT APPEARS ON YOUR OTHER DEVICES</text>
-  <g transform="translate(92,336) scale(0.72)"><rect x="0" y="0" width="86" height="56" rx="6" class="disp"/><rect x="0" y="0" width="86" height="56" rx="6" class="dispborde"/><path d="M-10 62h106a6 6 0 0 1-6 6H-4a6 6 0 0 1-6-6z" class="disp"/><path d="M-10 62h106a6 6 0 0 1-6 6H-4a6 6 0 0 1-6-6z" class="dispborde"/></g>
-  <g transform="translate(214,334) scale(0.72)"><rect x="0" y="0" width="52" height="70" rx="7" class="disp"/><rect x="0" y="0" width="52" height="70" rx="7" class="dispborde"/></g>
-  <g transform="translate(300,336) scale(0.72)"><rect x="0" y="0" width="34" height="62" rx="7" class="disp"/><rect x="0" y="0" width="34" height="62" rx="7" class="dispborde"/></g>
-  <path d="M170 366h34M258 366h32" class="gristrazo"/>
-  <text x="368" y="360" class="verde">✓ Through the iCloud Keychain</text>
-  <text x="368" y="384" class="suave" style="font-size:15px">Bought once, not once per machine.</text>
-</svg>
-    </div></div>
-  </section>
-</div>
-
-<section class="limite bloque">
-  <p class="kicker">Before you start</p>
-  <h2>The first time you open it.</h2>
-  <p class="apagado">macOS will ask for two permissions, and it's worth knowing why:
-  the <strong>microphone</strong>, so it can hear you, and <strong>Accessibility</strong>,
-  which is the only way macOS lets an app type inside another one. It doesn't ask for
-  screen recording, and it never will.</p>
-  <div class="acciones">
-    <a class="boton" href="/VoiceFlow.zip" download>Download for Mac</a>
-    <a class="boton2" href="/">Ver en español</a>
-  </div>
-  <p class="requisitos">Version 1.4.3 · 6.5 MB · Intel and Apple&nbsp;Silicon ·
-  requires macOS&nbsp;26</p>
-</section>
+<section class="final reveal"><img src="/img/icono.png" alt="" width="88" height="88"><h2>Stop typing what you can say.</h2>
+<a class="button" href="/VoiceFlow.zip" download>Download for Mac</a>
+<p class="meta">requires macOS 26 · Intel and Apple Silicon</p></section>
+</main>
+<div class="word" aria-hidden="true">VoiceFlow</div>
 <footer>
   <div class="limite">
-    <p><a href="/en/buy/">Buy Pro</a> · <a href="/en/licence/">The licence</a> · <a href="/en/privacy/">Privacy</a> · <a href="/en/release-notes/">Release notes</a></p>
+    <p><a href="/en/buy/">Buy Pro</a> · <a href="/en/licence/">The licence</a> · <a href="/en/privacy/">Privacy</a> · <a href="/en/terms/">Terms</a> · <a href="/en/release-notes/">Release notes</a></p>
     <p class="nota">Made in Spain. The app has no accounts and no telemetry: what you dictate never leaves your Mac.</p>
   </div>
 </footer>
+<script src="/home.js"></script>
+<script src="/family.js" data-app="voiceflow"></script>
 
 <!-- Cloudflare Web Analytics: counts visits with no cookies and no fingerprinting, so
      there is nothing to consent to and no banner. Unrelated to the app: what you
      dictate still never leaves the Mac. -->
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js"
         data-cf-beacon='{"token": "0e7438bd038744daa928f862cc8375f4"}'></script>
+</body>
+</html>

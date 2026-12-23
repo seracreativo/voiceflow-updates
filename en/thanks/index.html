@@ -22,13 +22,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" href="/img/icono-64.png">
   <link rel="apple-touch-icon" href="/img/icono.png">
+  <link rel="stylesheet" href="/home.css">
   <link rel="stylesheet" href="/_estilo.css">
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0d0d10" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f6f6f8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#07080a" media="(prefers-color-scheme: dark)">
 </head>
 <body>
-<div class="lineas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-
 <nav>
   <div class="limite">
     <a class="marca" href="/en/"><img src="/img/icono-64.png" alt="">VoiceFlow</a>
@@ -43,16 +42,21 @@
       <a class="boton" href="/VoiceFlow.zip" download>Download</a>
   </div>
 </nav>
+
+<main>
 <header class="hero limite">
   <h1>Done, and thank you.</h1>
   <p class="entradilla">The payment went through and Stripe's receipt is already in your inbox. The licence comes separately, and shortly: there's no robot here, a person issues it.</p>
 </header>
 
-<div class="limite">
+<div class="limite filas">
   <section class="fila">
     <div class="texto">
+      <div class="heading">
       <p class="kicker">01 · Right now</p>
       <h3>What's going to happen.</h3>
+      </div>
+      <div class="copy">
       <p class="apagado">Your licence is issued by hand and goes out by email. It usually takes a few hours, and at most a day.</p>
       <p class="apagado">It isn't for the craft of it: issuing licences automatically means putting the signing key on a server, and that key is the one thing in this project whose theft would force a new licence on everybody. While sales fit into a few minutes a day, it stays where it is.</p>
       <ul class="checks">
@@ -60,33 +64,45 @@
         <li><strong>If you didn't</strong>, we'll write to ask for it, or send it over and skip a step.</li>
         <li><strong>Meanwhile you keep dictating.</strong> The 14 days with everything in Pro haven't gone anywhere.</li>
       </ul>
+      </div>
     </div>
   </section>
   <section class="fila derecha">
     <div class="texto">
+      <div class="heading">
       <p class="kicker">02 · Your code</p>
       <h3>In case you haven't sent it yet.</h3>
+      </div>
+      <div class="copy">
       <p class="apagado">It's in the app, under <strong>Licence</strong> in the sidebar: the <em>Link my account</em> button copies it to the clipboard. It's a short, meaningless string, not your Apple ID.</p>
       <p class="apagado">Reply with that code and the licence goes out in the next batch.</p>
       <p class="apagado"><strong>Don't use iCloud?</strong> Say so and we'll send an unlinked licence, which works just the same on any Mac.</p>
+      </div>
     </div>
   </section>
   <section class="fila">
     <div class="texto">
+      <div class="heading">
       <p class="kicker">03 · If something fails</p>
       <h3>Just write.</h3>
+      </div>
+      <div class="copy">
       <p class="apagado">If a day goes by and nothing has arrived, reply to the Stripe receipt or write to us directly. Keep that receipt: it carries the order number, and with it your licence can be reissued if you ever lose it.</p>
       <p class="apagado">The full terms are on <a href="/en/terms/">this page</a>, refunds included.</p>
+      </div>
     </div>
   </section>
 </div>
 
+</main>
+<div class="word" aria-hidden="true">VoiceFlow</div>
 <footer>
   <div class="limite">
-    <p><a href="/en/buy/">Buy Pro</a> · <a href="/en/licence/">The licence</a> · <a href="/en/privacy/">Privacy</a> · <a href="/en/release-notes/">Release notes</a></p>
+    <p><a href="/en/buy/">Buy Pro</a> · <a href="/en/licence/">The licence</a> · <a href="/en/privacy/">Privacy</a> · <a href="/en/terms/">Terms</a> · <a href="/en/release-notes/">Release notes</a></p>
     <p class="nota">Made in Spain. The app has no accounts and no telemetry: what you dictate never leaves your Mac.</p>
   </div>
 </footer>
+<script src="/family.js" data-app="voiceflow"></script>
 
 <!-- Cloudflare Web Analytics: cuenta visitas del sitio sin cookies y sin huella del
      visitante, así que no hay nada que consentir y no lleva banner. No tiene relación

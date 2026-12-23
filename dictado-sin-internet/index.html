@@ -22,13 +22,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" href="/img/icono-64.png">
   <link rel="apple-touch-icon" href="/img/icono.png">
+  <link rel="stylesheet" href="/home.css">
   <link rel="stylesheet" href="/_estilo.css">
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0d0d10" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f6f6f8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#07080a" media="(prefers-color-scheme: dark)">
 </head>
 <body>
-<div class="lineas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-
 <nav>
   <div class="limite">
     <a class="marca" href="/"><img src="/img/icono-64.png" alt="">VoiceFlow</a>
@@ -43,39 +42,53 @@
       <a class="boton" href="/VoiceFlow.zip" download>Descargar</a>
   </div>
 </nav>
+
+<main>
 <header class="hero limite">
   <h1>Dictar en un Mac sin internet</h1>
   <p class="entradilla">Sí se puede, y no hace falta descargar ningún modelo: macOS trae el motor dentro desde la versión&nbsp;26. Lo raro no es que funcione —es que casi ninguna app de dictado lo aproveche.</p>
 </header>
 
-<div class="limite">
+<div class="limite filas">
   <section class="fila">
     <div class="texto">
+      <div class="heading">
       <p class="kicker">01 · El problema</p>
       <h3>Casi todas necesitan conexión.</h3>
+      </div>
+      <div class="copy">
       <p class="apagado">Mandan el audio a un servidor, lo transcriben allí y devuelven el texto. Lo hacen porque hasta hace poco era la única forma de conseguir buena precisión, y porque un servidor propio permite cobrar una suscripción.</p>
       <ul class="pegas">
         <li><strong>En un tren o en un avión no escribes.</strong> Sin cobertura no hay dictado, por muy caro que sea el plan.</li>
         <li><strong>Tu voz sale de tu ordenador.</strong> Si dictas informes médicos, expedientes o notas de un cliente, eso es una decisión que tomas por tu cuenta.</li>
         <li><strong>Esperas.</strong> La red añade su tiempo en cada dictado, y no hay forma de recuperarlo.</li>
       </ul>
+      </div>
     </div>
   </section>
   <section class="fila derecha">
     <div class="texto">
+      <div class="heading">
       <p class="kicker">02 · La otra vía</p>
       <h3>El motor ya está en tu Mac.</h3>
+      </div>
+      <div class="copy">
       <p class="apagado">Desde macOS&nbsp;26, Apple incluye <strong>SpeechAnalyzer</strong>, un motor de reconocimiento de voz que corre en el propio dispositivo y cubre 30 locales, con español de España, México, Chile y Estados Unidos entre ellos.</p>
       <p class="apagado">VoiceFlow está construido sobre él. Por eso el paquete pesa <strong>6,5&nbsp;MB</strong> y no descarga ningún modelo: lo que hace falta ya venía con el sistema.</p>
       <p class="apagado">La prueba se hace en diez segundos: <strong>apaga el Wi-Fi y sigue dictando.</strong></p>
+      </div>
     </div>
   </section>
   <section class="fila">
     <div class="texto">
+      <div class="heading">
       <p class="kicker">03 · El detalle</p>
       <h3>Qué funciona y qué no.</h3>
+      </div>
+      <div class="copy">
       <p class="apagado">Ser honesto con esto importa más que la promesa, porque es lo que se descubre al segundo día.</p>
       <p class="apagado">El pulido por reglas —muletillas, puntuación, acentos, correcciones habladas— no usa ningún modelo de lenguaje: son reglas deterministas que tardan <strong>menos de 10&nbsp;ms</strong> por dictado. Esa cifra sale del banco de pruebas del proyecto, que corre en cada cambio sobre 62 casos.</p>
+      </div>
     </div>
     <div class="media"><div class="marco">
       <div class="conNota">
@@ -97,15 +110,20 @@
   </section>
   <section class="fila derecha">
     <div class="texto">
+      <div class="heading">
       <p class="kicker">04 · La duda</p>
       <h3>¿Y el dictado que ya trae el Mac?</h3>
+      </div>
+      <div class="copy">
       <p class="apagado">También funciona sin conexión, y usa el mismo motor. La diferencia no está en transcribir: está en lo que pasa después.</p>
       <p class="apagado">Lo contamos entero en <a href="/vs/dictado-de-macos/">la comparación con el dictado de macOS</a>, con el mismo audio pasado por los dos caminos.</p>
+      </div>
     </div>
   </section>
 </div>
 
-<section class="limite bloque">
+<section class="limite final">
+  <img src="/img/icono.png" alt="" width="88" height="88">
   <p class="kicker">Probarlo</p>
   <h2>Gratis para empezar.</h2>
   <p class="apagado">Con 14 días de todo lo de Pro. Sin cuenta, sin correo y sin
@@ -117,12 +135,15 @@
   <p class="requisitos">Versión <span id="version">1.4.3</span> · 6.5 MB ·
   Intel y Apple&nbsp;Silicon · requiere macOS&nbsp;26</p>
 </section>
+</main>
+<div class="word" aria-hidden="true">VoiceFlow</div>
 <footer>
   <div class="limite">
-    <p><a href="/comprar">Comprar Pro</a> · <a href="/licencia">La licencia</a> · <a href="/privacidad/">Privacidad</a> · <a href="/notas-de-version/">Novedades</a></p>
+    <p><a href="/comprar">Comprar Pro</a> · <a href="/licencia">La licencia</a> · <a href="/privacidad/">Privacidad</a> · <a href="/condiciones/">Condiciones</a> · <a href="/notas-de-version/">Novedades</a></p>
     <p class="nota">Hecho en España. La app no lleva cuentas ni telemetría: lo que dictas no sale de tu Mac.</p>
   </div>
 </footer>
+<script src="/family.js" data-app="voiceflow"></script>
 
 <!-- Cloudflare Web Analytics: cuenta visitas del sitio sin cookies y sin huella del
      visitante, así que no hay nada que consentir y no lleva banner. No tiene relación
